@@ -1,7 +1,4 @@
-<!--
-Bilingual report — Русский (§RU) first, English (§EN) second.
-Shared language-neutral graph data in the Appendix.
--->
+
 
 # Security Reconnaissance Report — `gateway.boba.network`
 # Отчёт по рекогносцировке безопасности — `gateway.boba.network`
@@ -519,10 +516,6 @@ destinations. No user data was accessed, no wallet was connected, and no state w
 requester's own network metadata (egress IP) observed via `/cdn-cgi/trace` is intentionally
 omitted from this report.
 
-*(RU) Вся активность авторизована программой bug bounty Boba Network, ограничена единственным
-хостом в scope, только на чтение, с ограничением скорости и жёсткой границей против назначений
-вне scope. Данные пользователей не затрагивались, кошелёк не подключался, состояние не менялось.
-Сетевые метаданные заказчика (egress-IP) из `/cdn-cgi/trace` намеренно исключены из отчёта.*
 
 ---
 
